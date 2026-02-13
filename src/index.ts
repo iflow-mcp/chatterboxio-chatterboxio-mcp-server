@@ -60,10 +60,6 @@ function handleApiError(error: unknown, context: string): ToolResponse {
 const server = new McpServer({
   name: "chatterbox",
   version: "1.1.0",
-  capabilities: {
-    tools: {},
-    resources: {},
-  },
 });
 
 // Register tools
